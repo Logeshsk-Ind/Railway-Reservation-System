@@ -27,3 +27,51 @@ Railway-Reservation-System/
 ├── tasks.json               # VS Code build tasks
 ├── LICENSE                  # Apache-2.0 License
 └── README.md                # Project documentation
+```
+
+## Getting Started
+
+### Prerequisites
+
+- A C compiler such as **GCC** (MinGW on Windows, GCC/Clang on Linux/macOS)
+- Optionally, **Visual Studio Code** with the C/C++ extension (configuration files are included)
+
+### Clone the Repository
+
+```bash
+git clone [https://github.com/Logeshsk-Ind/Railway-Reservation-System.git](https://github.com/Logeshsk-Ind/Railway-Reservation-System.git)
+cd Railway-Reservation-System
+```
+
+### Compile and Run
+
+#### Option 1: Using GCC
+
+```bash
+gcc main.c -o rly
+```
+
+- **Windows:**
+  ```cmd
+  rly.exe
+  ```
+- **Linux / macOS:**
+  ```bash
+  ./rly
+  ```
+
+#### Option 2: Run the Pre-compiled Executable (Windows)
+
+You can directly run the included `rly.exe` file from your terminal or command prompt:
+
+```cmd
+.\rly.exe
+```
+
+## License
+
+This project is licensed under the **Apache License 2.0** — see the [LICENSE](LICENSE) file for details.
+
+## Author
+
+- **Logesh** ([@Logeshsk-Ind](https://github.com/Logeshsk-Ind))
